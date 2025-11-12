@@ -1,0 +1,270 @@
+{
+  "dataset": "sms_spam.csv",
+  "total_rows": 5572,
+  "counts": {
+    "spam": 747,
+    "ham": 4825
+  },
+  "class_balance": {
+    "spam": 0.13406317300789664,
+    "ham": 0.8659368269921034
+  },
+  "avg_len_chars": 80.02368987796123,
+  "median_len_chars": 61,
+  "avg_len_tokens": 16.079684134960516,
+  "median_len_tokens": 12,
+  "length_percentiles_chars": {
+    "p10": 25,
+    "p25": 35,
+    "p50": 61,
+    "p75": 121,
+    "p90": 155.90000000000055
+  },
+  "top_tokens_overall": [
+    {
+      "token": "i",
+      "count": 3008
+    },
+    {
+      "token": "to",
+      "count": 2242
+    },
+    {
+      "token": "you",
+      "count": 2241
+    },
+    {
+      "token": "a",
+      "count": 1435
+    },
+    {
+      "token": "the",
+      "count": 1328
+    },
+    {
+      "token": "u",
+      "count": 1192
+    },
+    {
+      "token": "and",
+      "count": 979
+    },
+    {
+      "token": "in",
+      "count": 898
+    },
+    {
+      "token": "is",
+      "count": 890
+    },
+    {
+      "token": "me",
+      "count": 802
+    },
+    {
+      "token": "my",
+      "count": 762
+    },
+    {
+      "token": "it",
+      "count": 747
+    },
+    {
+      "token": "for",
+      "count": 705
+    },
+    {
+      "token": "your",
+      "count": 681
+    },
+    {
+      "token": "of",
+      "count": 622
+    },
+    {
+      "token": "call",
+      "count": 591
+    },
+    {
+      "token": "that",
+      "count": 583
+    },
+    {
+      "token": "s",
+      "count": 578
+    },
+    {
+      "token": "have",
+      "count": 575
+    },
+    {
+      "token": "on",
+      "count": 537
+    }
+  ],
+  "top_tokens_spam": [
+    {
+      "token": "to",
+      "count": 467
+    },
+    {
+      "token": "call",
+      "count": 328
+    },
+    {
+      "token": "a",
+      "count": 294
+    },
+    {
+      "token": "you",
+      "count": 242
+    },
+    {
+      "token": "your",
+      "count": 227
+    },
+    {
+      "token": "now",
+      "count": 193
+    },
+    {
+      "token": "for",
+      "count": 179
+    },
+    {
+      "token": "or",
+      "count": 177
+    },
+    {
+      "token": "free",
+      "count": 170
+    },
+    {
+      "token": "the",
+      "count": 167
+    },
+    {
+      "token": "2",
+      "count": 156
+    },
+    {
+      "token": "txt",
+      "count": 152
+    },
+    {
+      "token": "is",
+      "count": 142
+    },
+    {
+      "token": "u",
+      "count": 130
+    },
+    {
+      "token": "have",
+      "count": 127
+    },
+    {
+      "token": "4",
+      "count": 127
+    },
+    {
+      "token": "from",
+      "count": 125
+    },
+    {
+      "token": "on",
+      "count": 120
+    },
+    {
+      "token": "ur",
+      "count": 114
+    },
+    {
+      "token": "mobile",
+      "count": 113
+    }
+  ],
+  "top_tokens_ham": [
+    {
+      "token": "i",
+      "count": 2025
+    },
+    {
+      "token": "you",
+      "count": 1347
+    },
+    {
+      "token": "to",
+      "count": 1213
+    },
+    {
+      "token": "a",
+      "count": 877
+    },
+    {
+      "token": "the",
+      "count": 861
+    },
+    {
+      "token": "in",
+      "count": 735
+    },
+    {
+      "token": "u",
+      "count": 696
+    },
+    {
+      "token": "and",
+      "count": 686
+    },
+    {
+      "token": "me",
+      "count": 659
+    },
+    {
+      "token": "is",
+      "count": 606
+    },
+    {
+      "token": "my",
+      "count": 599
+    },
+    {
+      "token": "it",
+      "count": 581
+    },
+    {
+      "token": "that",
+      "count": 483
+    },
+    {
+      "token": "of",
+      "count": 455
+    },
+    {
+      "token": "for",
+      "count": 441
+    },
+    {
+      "token": "s",
+      "count": 436
+    },
+    {
+      "token": "but",
+      "count": 411
+    },
+    {
+      "token": "so",
+      "count": 406
+    },
+    {
+      "token": "have",
+      "count": 401
+    },
+    {
+      "token": "can",
+      "count": 395
+    }
+  ],
+  "note": "We do not store or print any raw messages; tokens are aggregated counts only."
+}

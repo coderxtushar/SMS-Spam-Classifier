@@ -1,0 +1,140 @@
+{
+  "nbMetrics": {
+    "accuracy": 0.9829443447037702,
+    "precision": 0.9276315789473685,
+    "recall": 0.9463087248322147,
+    "f1_spam": 0.9368770764119602,
+    "f1_macro": 0.9635085952895297,
+    "confusion": {
+      "tp": 141,
+      "fp": 11,
+      "tn": 954,
+      "fn": 8
+    },
+    "roc_auc": null
+  },
+  "logMetrics": {
+    "accuracy": 0.8976660682226212,
+    "precision": 1,
+    "recall": 0.2348993288590604,
+    "f1_spam": 0.3804347826086956,
+    "f1_macro": 0.6623308942397685,
+    "confusion": {
+      "tp": 35,
+      "fp": 0,
+      "tn": 965,
+      "fn": 114
+    },
+    "roc_auc": 0.013624508815240799
+  },
+  "misclassified": [
+    {
+      "true": "spam",
+      "pred": "ham",
+      "prob_spam": 0.18353918105534828,
+      "text": "guess who am i?this is the first time i created a web page <url> read all i wrote. i'm waiting for your opinions. i want",
+      "reason": "Spam missing strong spam tokens (false negative)"
+    },
+    {
+      "true": "spam",
+      "pred": "ham",
+      "prob_spam": 0.34144064447405903,
+      "text": "please call <num> immediately as there is an urgent message waiting for you please_call call_<num> <num>_immediately imm",
+      "reason": "Spam missing strong spam tokens (false negative)"
+    },
+    {
+      "true": "spam",
+      "pred": "ham",
+      "prob_spam": 0.4952745774665961,
+      "text": "free for 1st week! no1 nokia tone <num> ur mob every week just txt nokia to <num> get txting and tell ur mates <url> pob",
+      "reason": "Spam missing strong spam tokens (false negative)"
+    },
+    {
+      "true": "spam",
+      "pred": "ham",
+      "prob_spam": 0.1911892295354906,
+      "text": "block breaker now comes in deluxe format with new features and great graphics from t-mobile. buy for just � <num> by rep",
+      "reason": "Spam missing strong spam tokens (false negative)"
+    },
+    {
+      "true": "spam",
+      "pred": "ham",
+      "prob_spam": 0.38544315755672953,
+      "text": "get the official england poly ringtone or colour flag on yer mobile for tonights game! text tone or flag to <num> . opto",
+      "reason": "Spam missing strong spam tokens (false negative)"
+    },
+    {
+      "true": "spam",
+      "pred": "ham",
+      "prob_spam": 0.4283184095104975,
+      "text": "camera - you are awarded a sipix digital camera! call <num> fromm landline. delivery within <num> days. camera_- -_you y",
+      "reason": "Spam missing strong spam tokens (false negative)"
+    },
+    {
+      "true": "spam",
+      "pred": "ham",
+      "prob_spam": 0.1418537112211262,
+      "text": "how about getting in touch with folks waiting for company? just txt back your name and age to opt in! enjoy the communit",
+      "reason": "Spam missing strong spam tokens (false negative)"
+    },
+    {
+      "true": "spam",
+      "pred": "ham",
+      "prob_spam": 0.3074137670585399,
+      "text": "you have won a nokia 7250i. this is what you get when you win our free auction. to take part send nokia to <num> now. hg",
+      "reason": "Spam missing strong spam tokens (false negative)"
+    }
+  ],
+  "topSpamTokens": [
+    {
+      "token": "<num>",
+      "weight": 5.936347498453722,
+      "comment": "Correlated with spam wording"
+    },
+    {
+      "token": "�",
+      "weight": 1.7765044223504396,
+      "comment": "Correlated with spam wording"
+    },
+    {
+      "token": "�_<num>",
+      "weight": 1.7765044223504396,
+      "comment": "Correlated with spam wording"
+    },
+    {
+      "token": "call_<num>",
+      "weight": 1.730321149666239,
+      "comment": "Spam often contains call-to-action"
+    },
+    {
+      "token": "to_<num>",
+      "weight": 1.6794415354494183,
+      "comment": "Correlated with spam wording"
+    },
+    {
+      "token": "call",
+      "weight": 1.5629108665750258,
+      "comment": "Spam often contains call-to-action"
+    },
+    {
+      "token": "free",
+      "weight": 1.349639894208221,
+      "comment": "Strongly indicative of offers"
+    },
+    {
+      "token": "<url>",
+      "weight": 1.2477214696545047,
+      "comment": "Correlated with spam wording"
+    },
+    {
+      "token": "txt",
+      "weight": 1.1600147039839503,
+      "comment": "Mobile message spam keyword"
+    },
+    {
+      "token": "to",
+      "weight": 1.102341765430468,
+      "comment": "Correlated with spam wording"
+    }
+  ]
+}
